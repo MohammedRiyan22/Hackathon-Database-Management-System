@@ -1,6 +1,6 @@
-# Hackathon Workspace
+# Hackathon Database Management System
 
-Hackathon Workspace is a desktop-based project management application built with Python, CustomTkinter, and MySQL. It provides a polished workspace for managing hackathon projects, team members, tasks, resources, and analytics.
+Hackathon Database Management System is a desktop-based project management application built with Python, CustomTkinter, and MySQL. It provides a polished workspace for managing hackathon projects, team members, tasks, resources, and analytics.
 
 ## Features
 
@@ -41,7 +41,7 @@ pip install -r requirements.txt
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_password
-DB_NAME=hackathon_workspace
+DB_NAME=hackathon_database_management_system
 ```
 
 5. Run the application:
@@ -61,7 +61,7 @@ python main.py
 
 1. Open MySQL Workbench.
 2. Click the `+` icon next to `MySQL Connections`.
-3. Set `Connection Name` to `Hackathon Workspace`.
+3. Set `Connection Name` to `Hackathon Database Management System`.
 4. Set `Hostname` to `localhost`.
 5. Set `Username` to the value in your `.env` file (for example `root`).
 6. Click `Store in Vault...` to enter your MySQL password.
