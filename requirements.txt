@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 customtkinter>=5.2.2
 mysql-connector-python>=8.3.0
 matplotlib>=3.8.0
 Pillow>=10.0.0
+=======
+customtkinter>=5.2.2
+mysql-connector-python>=8.3.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+>>>>>>> 894b546 (Update Hackathon Workspace project)
 python-dotenv>=1.0.0
