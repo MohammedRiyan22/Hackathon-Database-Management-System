@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Hackathon Database Management System
 
 Hackathon Database Management System is a desktop-based project management application built with Python, CustomTkinter, and MySQL. It provides a polished workspace for managing hackathon projects, team members, tasks, resources, and analytics.
